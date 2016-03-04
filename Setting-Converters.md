@@ -6,4 +6,4 @@ Super Users can set the converters that allow users to apply special conversions
 4.	In the **HTML Decode** text box, enter a comma-separated list of columns to be HTML Decoded. Note: This field decodes HTML Encoded Data, converting text such as \<b>"Hello"\</b> into **"Hello"**. This is useful for decoding data which was HTML Encoded when it was entered into the database so that the tags will be interpreted by the Web browser when the report is displayed. 
 5.	In the HTML Encode text box, enter a comma-separated list of columns to be HTML Encoded. Note: HTML Encodes Data, converting text such as **"Hello"** into \<b>"Hello"\</b>. This is useful for displaying raw HTML tags specified in the data. 
 ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Setting-Converters-1.png?raw=true)
-6.	Click the Update button.
+6.	Click the **Update** button.
