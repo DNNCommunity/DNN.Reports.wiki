@@ -1,7 +1,7 @@
 You can set the Microsoft SQL Server Data view in the Source option on the Active Date Source field for the Reports module. Note: This Data Source does not support the "{oQ}" and "{dO}" tokens since it is assumed the queries are for databases that are not related to DNN.
 
 1.	Go to a Reports module.
-2.	Select ![](../blob/development/wiki.images/Settings-Gear-on-Black.png?raw=true) **Manage** > ![](../blob/development/wiki.images/Settings-Gear-on-White.png?raw=true) **Settings** from the module actions menu.
+2.	Select ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Settings-Gear-on-Black.png?raw=true) **Manage** > ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Settings-Gear-on-White.png?raw=true) **Settings** from the module actions menu.
 3.	Go to the **Data Source Setting** section of the **Report Settings** tab.
 4.	In the **Title** text box, enter a title for the report.
 5.	**Optional**. In the **Description** text box, enter a description of the report.
@@ -13,7 +13,7 @@ You can set the Microsoft SQL Server Data view in the Source option on the Activ
         2.	In the **Database**, text box, enter the name of the database to connect to.
         3.	Choose from the following authentication options:
 
-            *	At Use **Integrated Security**, mark ![](../blob/development/wiki.images/Checkbox-Checked.png?raw=true) the check box to use the user on the web server that is running DNN (usually the *NT AUTHORITY\NETWORK SERVICE* user account) to determine the exact name of the account that will be used to authenticate with the SQL Server. 
+            *	At Use **Integrated Security**, mark ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Checkbox-Checked.png?raw=true) the check box to use the user on the web server that is running DNN (usually the *NT AUTHORITY\NETWORK SERVICE* user account) to determine the exact name of the account that will be used to authenticate with the SQL Server. 
 
             *	Enter the **User Name** and **Password** of the user that will be used to authenticate with the SQL Server.
 
