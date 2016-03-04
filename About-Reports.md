@@ -3,4 +3,4 @@ The Reports module displays the results of an SQL query to the site's database. 
 Reports must be deployed and installed by a Super User.  Install and source packages can be downloaded from the [releases page](https://github.com/DNNCommunity/DNN.Reports/releases) and feature requests, bug links and general questions can be submitted via the [issues page](https://github.com/DNNCommunity/DNN.Reports/issues). 
 **Module Version**: 05.07.01 / **Minimum DNN Version**: 07.01.02
 
-![Reports](../blob/development/wiki.images/Reports-1.png?raw=true)
+![Reports](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Reports-1.png?raw=true)
