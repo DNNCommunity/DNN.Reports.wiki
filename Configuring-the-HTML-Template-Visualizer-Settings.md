@@ -2,7 +2,7 @@ Page Editors can configure the Active Visualizer field (located in the Display a
 Here's how to configure the HTML Template Visualizer settings on the Active Visualizer:
 
 1.	Go to a Reports module.
-2.	Select ![](../blob/development/wiki.images/Settings-Gear-on-Black.png?raw=true) **Manage** > ![](../blob/development/wiki.images/Settings-Gear-on-White.png?raw=true) **Settings** from the module actions menu.
+2.	Select ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Settings-Gear-on-Black.png?raw=true) **Manage** > ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Settings-Gear-on-White.png?raw=true) **Settings** from the module actions menu.
 3.	Go to the **Display and Caching Settings** section of the **Report Settings** tab.
 4.	At **Active Visualizer**, select **HTML Template Visualizer**. This displays the Template File fields. 
 5.	At **Template File**, set the link to the HTML template file or upload the new file.
@@ -13,5 +13,5 @@ E.g. the following HTML Template was used to produce the output seen below, whic
      <h1>Module #[ModuleID]</h1>
      <p>Title: [ModuleTitle]</p>
 
-![](../blob/development/wiki.images/Configuring-the-HTML-Template-Visualizer-Settings-1.png?raw=true)   
+![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Configuring-the-HTML-Template-Visualizer-Settings-1.png?raw=true)   
 *Example of HTML Template*
