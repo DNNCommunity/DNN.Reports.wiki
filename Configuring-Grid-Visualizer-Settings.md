@@ -5,7 +5,8 @@ Here's how to set the Grid Visualizer settings of the Active Visualizer:
 2.	Select ![](../blob/development/wiki.images/Settings-Gear-on-Black.png?raw=true) **Manage** > ![](../blob/development/wiki.images/Settings-Gear-on-White.png?raw=true) **Settings** from the module actions menu.
 3.	Go to the **Display and Caching Settings** section of the **Report Settings** tab.
 4.	At **Active Visualizer**, select **Grid Visualizer**. 
-5.	At **Enable Paging?**, mark ![](../blob/development/wiki.images/Checkbox-Checked.png?raw=true) the check box to enable paging on the grid, and then enter the number of rows to be displayed on each page of data into the **Page Size** text box - OR - unmark ![](../blob/development/wiki.images/Checkbox-Unchecked.png?raw=true) the check box to disable paging and display all data on one page. 
+5.	At **Enable Paging?**, mark ![](../blob/development/wiki.images/Checkbox-Checked.png?raw=true) the check box to enable paging on the grid, and then enter the number of rows to be displayed on each page of data into the **Page Size** text box,  
+ - OR - unmark ![](../blob/development/wiki.images/Checkbox-Unchecked.png?raw=true) the check box to disable paging and display all data on one page. 
 6.	**Optional**. At **Enable Sorting**, mark ![](../blob/development/wiki.images/Checkbox-Checked.png?raw=true) the check box to enable users to sort data (by clicking on a column header to sort by that column).  
 Note: The "Show Header" field must be enabled to access sorting.
 7.	**Optional**. At **Show Header**, mark ![](../blob/development/wiki.images/Checkbox-Checked.png?raw=true) the check box to display column headers on the grid. 
