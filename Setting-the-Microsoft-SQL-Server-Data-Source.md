@@ -10,7 +10,7 @@ You can set the Microsoft SQL Server Data view in the Source option on the Activ
 
     *	Select **Generate a Connection String** to generate a connection string based on options entered. 
         1.	In the **Server Name** text box, enter the name of the server to connect to. 
-        2.	In the **Database**, text box, enter the name of the database to connect to.
+        2.	In the **Database** text box, enter the name of the database to connect to.
         3.	Choose from the following authentication options:
 
             *	At Use **Integrated Security**, mark ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Checkbox-Checked.png?raw=true) the check box to use the user on the web server that is running DNN (usually the *NT AUTHORITY\NETWORK SERVICE* user account) to determine the exact name of the account that will be used to authenticate with the SQL Server. 
