@@ -13,8 +13,8 @@ Use the Show Xml Source command to check the exact XML returned by the Data Sour
 
     <xsl:stylesheetversion="1.0" xmlns:xsl="http://www.w3.org/-1999/XSL/Transform">
     <xsl:outputmethod="xml" indent="yes" 
-    doctype-system="http://www.w3.org/TR/xhtml1/DTD/xhtml1-tran-sitional.dtd"
-    doctype-public="-//W3C//DTD XHTML 1.0 Transitional//EN"/>
+      doctype-system="http://www.w3.org/TR/xhtml1/DTD/xhtml1-tran-sitional.dtd"
+      doctype-public="-//W3C//DTD XHTML 1.0 Transitional//EN"/>
     <xsl":template match="/DocumentElement/QueryResults">
     <h1>Module =<xsl:value-ofselect="ModuleID"/></h1>
     <p>Title: <xsl:value-ofselect="ModuleTitle"/></p>
@@ -29,6 +29,6 @@ Here's how to configure the XSL Transformation Visualizer settings for the Activ
 2.	Select ![](../blob/development/wiki.images/Settings-Gear-on-Black.png?raw=true) **Manage** > ![](../blob/development/wiki.images/Settings-Gear-on-White.png?raw=true) **Settings** from the module actions menu.
 3.	Go to the **Display and Caching Settings** section of the **Report Settings** tab.
 4.	At **Active Visualizer**, select **XSL Transformation Visualizer**. 
-5.	At **Transform File**, select the XSLT file to use for generating the display. Failure to set this option to a file may result in an error. 
-6.	At **Link Type**, select the link to the transform file.
+5.	At **Transform File**, select the **Link Type** (URL or a File on Your Site).
+6.	At **Transform File**, select the XSLT file to use for generating the display. Failure to set this option to a file may result in an error. 
 7.	Click the **Update** button. 
