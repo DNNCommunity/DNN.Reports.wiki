@@ -23,4 +23,4 @@ Here's how to set the DNN Data Source:
 
     SELECT * FROM {oQ}Users WHERE UserID = @UserID 
 
-See "[Sample Report: Counting Users In Each Role](Sample-Report:-Counting-Users-In-Each-Role)".
+See "[Sample Report: Counting Users In Each Role](/DNNCommunity/DNN.Reports/wiki/Sample-Report:-Counting-Users-In-Each-Role)".
