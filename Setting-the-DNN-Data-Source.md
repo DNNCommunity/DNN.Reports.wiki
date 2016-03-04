@@ -7,7 +7,7 @@ Aside from the standard SQL syntax, this data source accepts two special 'tokens
 Here's how to set the DNN Data Source:
 
 1.	Go to a Reports module.
-2.	Select ![](../blob/development/wiki.images/Settings-Gear-on-Black.png?raw=true) **Manage** > ![](../blob/development/wiki.images/Settings-Gear-on-White.png?raw=true) **Settings** from the module actions menu.
+2.	Select ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Settings-Gear-on-Black.png?raw=true) **Manage** > ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Settings-Gear-on-White.png?raw=true) **Settings** from the module actions menu.
 3.	Go to the **Data Source Settings** section of the **Report Settings** tab.
 4.	In the **Title** text box, enter a title for the report. Note: "Title" and "Description" are both displayed on the module when "Show Info Pane" is selected. The Title and Description are also included in export files when Export Content is selected.
 5.	**Optional**. In the **Description** text box, enter a description of the report. 
@@ -21,6 +21,6 @@ Here's how to set the DNN Data Source:
 
 **Parameters**: The DNN Data Source supports parameterized queries. E.g. To retrieve the record in the Users table corresponding to the current user, use the query: 
 
-    SELECT * FROM {oQ}Users WHERE UserID = @UserID. 
+    SELECT * FROM {oQ}Users WHERE UserID = @UserID 
 
 See "[Sample Report: Counting Users In Each Role](Sample-Report-Counting-Users-In-Each-Role)".
