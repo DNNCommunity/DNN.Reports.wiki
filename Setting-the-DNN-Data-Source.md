@@ -2,7 +2,7 @@ You can set the Reports module to use the DNN Data Source, which retrieves data 
 
     SELECT * FROM {oQ}Tabs
  
-Aside from the standard SQL syntax, this data source accepts two special 'tokens' which will be replaced when the query is run. The "{oQ}" token is replaced with the object qualifier configured for the database. The "{dO}" token is replaced with the database owner configured for the database. Users can also use the longer "{objectQualifier}" and "{databaseOwner}" tokens. This allows the queries to be moved between database configurations without changing the query.
+Aside from the standard SQL syntax, this data source accepts two special 'tokens' which will be replaced when the query is run. The "{oQ}" token is replaced with the object qualifier configured for the database. The "{dO}" token is replaced with the database owner configured for the database. Users can also use the longer "{objectQualifier}" and "{databaseOwner}" tokens. These tokens allow the queries to be moved between database configurations without changing the query.
 
 Here's how to set the DNN Data Source:
 
