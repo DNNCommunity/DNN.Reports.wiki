@@ -12,7 +12,7 @@ WHERE T.Title  <> ''
 ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Sample-Report-Using-XSLT-To-Display-SEO-Characteristics-1.png?raw=true)
 7.	Go to the **Display and Caching Settings** section and mark ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Checkbox-Checked.png?raw=true) the **Show Info Pane** and **Auto Run Report** check boxes.
 8.	At **Active Visualizer**, select **XSL Transformation Visualizer**.
-9.	In the **Location: (Enter The Address Of The Link)** text box, enter `https://github.com/DNNCommunity/DNN.Reports/blob/development/wiki.images/DNN Reports.xsl`.
+9.	In the **Location: (Enter The Address Of The Link)** text box, enter `https://github.com/DNNCommunity/DNN.Reports/blob/development/wiki.images/DNN Reports.xsl?raw=true`.
 ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Sample-Report-Using-XSLT-To-Display-SEO-Characteristics-2.png?raw=true)
 9.	Click the **Update** button.
 
