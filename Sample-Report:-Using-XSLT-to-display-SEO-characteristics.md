@@ -1,3 +1,5 @@
+**This sample will only work for versions higher than Reports 06.00.00!**
+
 The sample report in this short tutorial uses XSLT to display the SEO Characteristics of the site. If the texts are too long they get displayed in red.
 
 1.	Go to a Reports module.
