@@ -12,7 +12,7 @@ The Reports module can be extended in two ways by installing custom add-in data 
 
 New add-ins can be installed using the **Install Visualizer** and **Install Data Source** commands at the bottom of the page. After clicking one of these links, select a ZIP file containing a Reports Add-In package and install it into the system. Custom Add-Ins installed using these commands can be uninstalled by clicking the **Delete** ![](/DNNCommunity/DNN.Reports/blob/development/wiki.images/Delete-X-Button.png?raw=true) button in the far left column of the grid. A number of additional Add-Ins are included with the Reports module package, but are not installed by default due to external dependencies. This section details how to install the required components and use these Add-Ins.
 
-######Parameterized Queries#
+# Parameterized Queries
 All data sources support the use of parameters in their queries. The following parameters are supported by default:
 *	**@UserID**: Replaced with the ID of the User who is currently viewing the report.
 *	**@TabID**: Replaced with the ID of the Tab (Page) on which this module is situated.  
